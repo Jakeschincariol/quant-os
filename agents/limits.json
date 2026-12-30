@@ -1,0 +1,8 @@
+{
+  "account": 10000,
+  "risk_per_trade": 0.01,
+  "largest_position": 0.25,
+  "open_trades": 5,
+  "fewest_backtest_trades": 20,
+  "worst_bad_case": -1.5
+}

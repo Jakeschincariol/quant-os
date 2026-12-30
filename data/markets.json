@@ -1,0 +1,5 @@
+{
+  "stocks": ["AAPL", "NVDA", "TSLA", "MSFT", "AMZN", "META", "GOOGL", "AMD", "JPM"],
+  "index funds": ["SPY", "QQQ", "DIA", "IWM"],
+  "crypto": ["BTC-USD", "ETH-USD"]
+}

@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 data/fetch.py:*)",
+      "Bash(python3 agents/scan.py:*)",
+      "Bash(python3 agents/news.py:*)",
+      "Bash(python3 agents/backtest.py:*)",
+      "Bash(python3 agents/run.py:*)",
+      "Bash(python3 agents/execute.py:*)",
+      "Bash(python3 agents/check.py:*)",
+      "Bash(python3 simulator/simulate.py:*)"
+    ],
+    "deny": [
+      "Bash(python3 approvals/approve.py:*)",
+      "Bash(*approvals/approve.py*)",
+      "Edit(/approvals/**)"
+    ],
+    "ask": [
+      "Edit(/agents/limits.json)"
+    ]
+  }
+}
